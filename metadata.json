@@ -1,0 +1,6 @@
+{
+  "name": "BharatTrade Pro",
+  "description": "Advanced Indian stock and F&O trading terminal with real-time technical analysis, high-accuracy prediction engine, live indicator signals, option chain, and ultra-fast order execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
